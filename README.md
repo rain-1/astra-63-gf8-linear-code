@@ -1,4 +1,14 @@
-# A linear [100,11,68] code over GF(8)
+# Linear codes over GF(8) of dimension 11
+
+**[Read the latest paper](followup/paper.pdf)** · [Matrices, proofs and checks](followup/)
+
+Version 2 gives [98,11,68], [100,11,69] and [101,11,70] codes and
+upper bounds at nearby lengths. The length-100 distance improves by one
+over the original release below. Run `bash followup/check.sh` to verify v2.
+
+---
+
+## Original release · A linear [100,11,68] code over GF(8)
 
 [Read the preprint (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [Generator matrix](matrix.txt) · [Reproduce the computations](reproduce.sh)
 
